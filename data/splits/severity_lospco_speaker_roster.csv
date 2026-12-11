@@ -1,0 +1,16 @@
+dataset,speaker_id,diagnosis,severity_class,eligibility,is_excluded,exclusion_reason,exclusion_source
+UA-Speech,F02,DYSARTHRIC,Low,eligible,false,,
+UA-Speech,F03,DYSARTHRIC,Very Low,eligible,false,,
+UA-Speech,F04,DYSARTHRIC,Medium,eligible,false,,
+UA-Speech,F05,DYSARTHRIC,High,eligible,false,,
+UA-Speech,M01,DYSARTHRIC,Very Low,excluded,true,User-specified exclusion to create three eligible speakers per severity class; not an author-confirmed 2026 paper speaker exclusion.,user-supplied task; paper does not identify these speaker IDs
+UA-Speech,M04,DYSARTHRIC,Very Low,eligible,false,,
+UA-Speech,M05,DYSARTHRIC,Medium,eligible,false,,
+UA-Speech,M07,DYSARTHRIC,Low,eligible,false,,
+UA-Speech,M08,DYSARTHRIC,High,eligible,false,,
+UA-Speech,M09,DYSARTHRIC,High,excluded,true,User-specified exclusion to create three eligible speakers per severity class; not an author-confirmed 2026 paper speaker exclusion.,user-supplied task; paper does not identify these speaker IDs
+UA-Speech,M10,DYSARTHRIC,High,eligible,false,,
+UA-Speech,M11,DYSARTHRIC,Medium,eligible,false,,
+UA-Speech,M12,DYSARTHRIC,Very Low,eligible,false,,
+UA-Speech,M14,DYSARTHRIC,High,excluded,true,User-specified exclusion to create three eligible speakers per severity class; not an author-confirmed 2026 paper speaker exclusion.,user-supplied task; paper does not identify these speaker IDs
+UA-Speech,M16,DYSARTHRIC,Low,eligible,false,,

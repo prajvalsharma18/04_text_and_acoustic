@@ -1,0 +1,27 @@
+{
+  "binary_condition_fold_evaluations": 112,
+  "canonical_binary_folds": 28,
+  "canonical_severity_folds": 15,
+  "canonical_total_folds": 43,
+  "embedding_extraction": false,
+  "evaluation_metrics": false,
+  "evaluation_protocol": "LOSO",
+  "leakage_rules": {
+    "feature_selection_fitted_on_training_only": true,
+    "held_out_test_speaker_unseen_during_model_fitting": true,
+    "hyperparameter_selection_excludes_test_speaker": true,
+    "normalization_fitted_on_training_only": true
+  },
+  "microphone_conditions": [
+    "M3",
+    "M5",
+    "M6",
+    "M7"
+  ],
+  "model_loading": false,
+  "severity_condition_fold_evaluations": 60,
+  "speaker_level_splitting": true,
+  "total_condition_fold_evaluations": 172,
+  "training": false,
+  "utterance_level_random_splitting": false
+}

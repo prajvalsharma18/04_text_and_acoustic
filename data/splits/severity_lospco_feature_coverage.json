@@ -1,0 +1,251 @@
+{
+  "blocked_microphones": [
+    "M2",
+    "M4"
+  ],
+  "complete_microphones": [
+    "M3",
+    "M5",
+    "M6",
+    "M7",
+    "M8"
+  ],
+  "dataset": "UA-Speech",
+  "features_extracted_during_audit": false,
+  "microphones": {
+    "M2": {
+      "all_excluded_speakers_absent_from_eligible_rows": true,
+      "expected_recording_count": 6120,
+      "feature_recording_count": 6120,
+      "matched_recording_count": 6120,
+      "missing_recording_count": 0,
+      "missing_recordings_by_speaker": {},
+      "missing_speakers": [
+        "M04",
+        "M11",
+        "M12",
+        "M16"
+      ],
+      "present_speakers_by_severity": {
+        "High": [
+          "F05",
+          "M08",
+          "M10"
+        ],
+        "Low": [
+          "F02",
+          "M07"
+        ],
+        "Medium": [
+          "F04",
+          "M05"
+        ],
+        "Very Low": [
+          "F03"
+        ]
+      },
+      "status": "blocked_incomplete_feature_coverage",
+      "unexpected_recording_count": 0
+    },
+    "M3": {
+      "all_excluded_speakers_absent_from_eligible_rows": true,
+      "expected_recording_count": 9180,
+      "feature_recording_count": 9180,
+      "matched_recording_count": 9180,
+      "missing_recording_count": 0,
+      "missing_recordings_by_speaker": {},
+      "missing_speakers": [],
+      "present_speakers_by_severity": {
+        "High": [
+          "F05",
+          "M08",
+          "M10"
+        ],
+        "Low": [
+          "F02",
+          "M07",
+          "M16"
+        ],
+        "Medium": [
+          "F04",
+          "M05",
+          "M11"
+        ],
+        "Very Low": [
+          "F03",
+          "M04",
+          "M12"
+        ]
+      },
+      "status": "complete",
+      "unexpected_recording_count": 0
+    },
+    "M4": {
+      "all_excluded_speakers_absent_from_eligible_rows": true,
+      "expected_recording_count": 8415,
+      "feature_recording_count": 8415,
+      "matched_recording_count": 8415,
+      "missing_recording_count": 0,
+      "missing_recordings_by_speaker": {},
+      "missing_speakers": [
+        "M04"
+      ],
+      "present_speakers_by_severity": {
+        "High": [
+          "F05",
+          "M08",
+          "M10"
+        ],
+        "Low": [
+          "F02",
+          "M07",
+          "M16"
+        ],
+        "Medium": [
+          "F04",
+          "M05",
+          "M11"
+        ],
+        "Very Low": [
+          "F03",
+          "M12"
+        ]
+      },
+      "status": "blocked_incomplete_feature_coverage",
+      "unexpected_recording_count": 0
+    },
+    "M5": {
+      "all_excluded_speakers_absent_from_eligible_rows": true,
+      "expected_recording_count": 9180,
+      "feature_recording_count": 9180,
+      "matched_recording_count": 9180,
+      "missing_recording_count": 0,
+      "missing_recordings_by_speaker": {},
+      "missing_speakers": [],
+      "present_speakers_by_severity": {
+        "High": [
+          "F05",
+          "M08",
+          "M10"
+        ],
+        "Low": [
+          "F02",
+          "M07",
+          "M16"
+        ],
+        "Medium": [
+          "F04",
+          "M05",
+          "M11"
+        ],
+        "Very Low": [
+          "F03",
+          "M04",
+          "M12"
+        ]
+      },
+      "status": "complete",
+      "unexpected_recording_count": 0
+    },
+    "M6": {
+      "all_excluded_speakers_absent_from_eligible_rows": true,
+      "expected_recording_count": 9180,
+      "feature_recording_count": 9180,
+      "matched_recording_count": 9180,
+      "missing_recording_count": 0,
+      "missing_recordings_by_speaker": {},
+      "missing_speakers": [],
+      "present_speakers_by_severity": {
+        "High": [
+          "F05",
+          "M08",
+          "M10"
+        ],
+        "Low": [
+          "F02",
+          "M07",
+          "M16"
+        ],
+        "Medium": [
+          "F04",
+          "M05",
+          "M11"
+        ],
+        "Very Low": [
+          "F03",
+          "M04",
+          "M12"
+        ]
+      },
+      "status": "complete",
+      "unexpected_recording_count": 0
+    },
+    "M7": {
+      "all_excluded_speakers_absent_from_eligible_rows": true,
+      "expected_recording_count": 9180,
+      "feature_recording_count": 9180,
+      "matched_recording_count": 9180,
+      "missing_recording_count": 0,
+      "missing_recordings_by_speaker": {},
+      "missing_speakers": [],
+      "present_speakers_by_severity": {
+        "High": [
+          "F05",
+          "M08",
+          "M10"
+        ],
+        "Low": [
+          "F02",
+          "M07",
+          "M16"
+        ],
+        "Medium": [
+          "F04",
+          "M05",
+          "M11"
+        ],
+        "Very Low": [
+          "F03",
+          "M04",
+          "M12"
+        ]
+      },
+      "status": "complete",
+      "unexpected_recording_count": 0
+    },
+    "M8": {
+      "all_excluded_speakers_absent_from_eligible_rows": true,
+      "expected_recording_count": 9180,
+      "feature_recording_count": 9180,
+      "matched_recording_count": 9180,
+      "missing_recording_count": 0,
+      "missing_recordings_by_speaker": {},
+      "missing_speakers": [],
+      "present_speakers_by_severity": {
+        "High": [
+          "F05",
+          "M08",
+          "M10"
+        ],
+        "Low": [
+          "F02",
+          "M07",
+          "M16"
+        ],
+        "Medium": [
+          "F04",
+          "M05",
+          "M11"
+        ],
+        "Very Low": [
+          "F03",
+          "M04",
+          "M12"
+        ]
+      },
+      "status": "complete",
+      "unexpected_recording_count": 0
+    }
+  },
+  "model_feature_directory": "features/wav2vec2_base_960h"
+}

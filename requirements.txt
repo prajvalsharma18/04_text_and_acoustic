@@ -1,0 +1,10 @@
+# Exact versions used to produce the reference numbers (same lab machine,
+# Python 3.13, CUDA 12.4, RTX 4060). The SVM step is deterministic; matching
+# these for feature extraction guarantees identical numbers.
+torch==2.6.0
+transformers==5.4.0
+scikit-learn==1.8.0
+numpy==2.3.3
+librosa==0.11.0
+joblib==1.5.3
+tqdm==4.67.1

@@ -1,0 +1,44 @@
+experiment,fold_id,test_speaker_id,train_speaker_count,test_speaker_count,train_class_counts,train_severity_counts
+binary_detection,binary_01,CF02,27,1,"{""Dysarthric"": 15, ""Healthy"": 12}",{}
+binary_detection,binary_02,CF03,27,1,"{""Dysarthric"": 15, ""Healthy"": 12}",{}
+binary_detection,binary_03,CF04,27,1,"{""Dysarthric"": 15, ""Healthy"": 12}",{}
+binary_detection,binary_04,CF05,27,1,"{""Dysarthric"": 15, ""Healthy"": 12}",{}
+binary_detection,binary_05,CM01,27,1,"{""Dysarthric"": 15, ""Healthy"": 12}",{}
+binary_detection,binary_06,CM04,27,1,"{""Dysarthric"": 15, ""Healthy"": 12}",{}
+binary_detection,binary_07,CM05,27,1,"{""Dysarthric"": 15, ""Healthy"": 12}",{}
+binary_detection,binary_08,CM06,27,1,"{""Dysarthric"": 15, ""Healthy"": 12}",{}
+binary_detection,binary_09,CM08,27,1,"{""Dysarthric"": 15, ""Healthy"": 12}",{}
+binary_detection,binary_10,CM09,27,1,"{""Dysarthric"": 15, ""Healthy"": 12}",{}
+binary_detection,binary_11,CM10,27,1,"{""Dysarthric"": 15, ""Healthy"": 12}",{}
+binary_detection,binary_12,CM12,27,1,"{""Dysarthric"": 15, ""Healthy"": 12}",{}
+binary_detection,binary_13,CM13,27,1,"{""Dysarthric"": 15, ""Healthy"": 12}",{}
+binary_detection,binary_14,F02,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_15,F03,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_16,F04,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_17,F05,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_18,M01,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_19,M04,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_20,M05,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_21,M07,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_22,M08,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_23,M09,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_24,M10,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_25,M11,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_26,M12,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_27,M14,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+binary_detection,binary_28,M16,27,1,"{""Dysarthric"": 14, ""Healthy"": 13}",{}
+severity_classification,severity_01,F02,14,1,"{""Dysarthric"": 14}","{""High"": 5, ""Low"": 2, ""Medium"": 3, ""Very Low"": 4}"
+severity_classification,severity_02,F03,14,1,"{""Dysarthric"": 14}","{""High"": 5, ""Low"": 3, ""Medium"": 3, ""Very Low"": 3}"
+severity_classification,severity_03,F04,14,1,"{""Dysarthric"": 14}","{""High"": 5, ""Low"": 3, ""Medium"": 2, ""Very Low"": 4}"
+severity_classification,severity_04,F05,14,1,"{""Dysarthric"": 14}","{""High"": 4, ""Low"": 3, ""Medium"": 3, ""Very Low"": 4}"
+severity_classification,severity_05,M01,14,1,"{""Dysarthric"": 14}","{""High"": 5, ""Low"": 3, ""Medium"": 3, ""Very Low"": 3}"
+severity_classification,severity_06,M04,14,1,"{""Dysarthric"": 14}","{""High"": 5, ""Low"": 3, ""Medium"": 3, ""Very Low"": 3}"
+severity_classification,severity_07,M05,14,1,"{""Dysarthric"": 14}","{""High"": 5, ""Low"": 3, ""Medium"": 2, ""Very Low"": 4}"
+severity_classification,severity_08,M07,14,1,"{""Dysarthric"": 14}","{""High"": 5, ""Low"": 2, ""Medium"": 3, ""Very Low"": 4}"
+severity_classification,severity_09,M08,14,1,"{""Dysarthric"": 14}","{""High"": 4, ""Low"": 3, ""Medium"": 3, ""Very Low"": 4}"
+severity_classification,severity_10,M09,14,1,"{""Dysarthric"": 14}","{""High"": 4, ""Low"": 3, ""Medium"": 3, ""Very Low"": 4}"
+severity_classification,severity_11,M10,14,1,"{""Dysarthric"": 14}","{""High"": 4, ""Low"": 3, ""Medium"": 3, ""Very Low"": 4}"
+severity_classification,severity_12,M11,14,1,"{""Dysarthric"": 14}","{""High"": 5, ""Low"": 3, ""Medium"": 2, ""Very Low"": 4}"
+severity_classification,severity_13,M12,14,1,"{""Dysarthric"": 14}","{""High"": 5, ""Low"": 3, ""Medium"": 3, ""Very Low"": 3}"
+severity_classification,severity_14,M14,14,1,"{""Dysarthric"": 14}","{""High"": 4, ""Low"": 3, ""Medium"": 3, ""Very Low"": 4}"
+severity_classification,severity_15,M16,14,1,"{""Dysarthric"": 14}","{""High"": 5, ""Low"": 2, ""Medium"": 3, ""Very Low"": 4}"

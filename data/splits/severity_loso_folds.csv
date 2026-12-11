@@ -1,0 +1,226 @@
+experiment,fold_id,speaker_id,role,class_label,severity_label
+severity_classification,severity_01,F02,test,Dysarthric,Low
+severity_classification,severity_01,F03,train,Dysarthric,Very Low
+severity_classification,severity_01,F04,train,Dysarthric,Medium
+severity_classification,severity_01,F05,train,Dysarthric,High
+severity_classification,severity_01,M01,train,Dysarthric,Very Low
+severity_classification,severity_01,M04,train,Dysarthric,Very Low
+severity_classification,severity_01,M05,train,Dysarthric,Medium
+severity_classification,severity_01,M07,train,Dysarthric,Low
+severity_classification,severity_01,M08,train,Dysarthric,High
+severity_classification,severity_01,M09,train,Dysarthric,High
+severity_classification,severity_01,M10,train,Dysarthric,High
+severity_classification,severity_01,M11,train,Dysarthric,Medium
+severity_classification,severity_01,M12,train,Dysarthric,Very Low
+severity_classification,severity_01,M14,train,Dysarthric,High
+severity_classification,severity_01,M16,train,Dysarthric,Low
+severity_classification,severity_02,F02,train,Dysarthric,Low
+severity_classification,severity_02,F03,test,Dysarthric,Very Low
+severity_classification,severity_02,F04,train,Dysarthric,Medium
+severity_classification,severity_02,F05,train,Dysarthric,High
+severity_classification,severity_02,M01,train,Dysarthric,Very Low
+severity_classification,severity_02,M04,train,Dysarthric,Very Low
+severity_classification,severity_02,M05,train,Dysarthric,Medium
+severity_classification,severity_02,M07,train,Dysarthric,Low
+severity_classification,severity_02,M08,train,Dysarthric,High
+severity_classification,severity_02,M09,train,Dysarthric,High
+severity_classification,severity_02,M10,train,Dysarthric,High
+severity_classification,severity_02,M11,train,Dysarthric,Medium
+severity_classification,severity_02,M12,train,Dysarthric,Very Low
+severity_classification,severity_02,M14,train,Dysarthric,High
+severity_classification,severity_02,M16,train,Dysarthric,Low
+severity_classification,severity_03,F02,train,Dysarthric,Low
+severity_classification,severity_03,F03,train,Dysarthric,Very Low
+severity_classification,severity_03,F04,test,Dysarthric,Medium
+severity_classification,severity_03,F05,train,Dysarthric,High
+severity_classification,severity_03,M01,train,Dysarthric,Very Low
+severity_classification,severity_03,M04,train,Dysarthric,Very Low
+severity_classification,severity_03,M05,train,Dysarthric,Medium
+severity_classification,severity_03,M07,train,Dysarthric,Low
+severity_classification,severity_03,M08,train,Dysarthric,High
+severity_classification,severity_03,M09,train,Dysarthric,High
+severity_classification,severity_03,M10,train,Dysarthric,High
+severity_classification,severity_03,M11,train,Dysarthric,Medium
+severity_classification,severity_03,M12,train,Dysarthric,Very Low
+severity_classification,severity_03,M14,train,Dysarthric,High
+severity_classification,severity_03,M16,train,Dysarthric,Low
+severity_classification,severity_04,F02,train,Dysarthric,Low
+severity_classification,severity_04,F03,train,Dysarthric,Very Low
+severity_classification,severity_04,F04,train,Dysarthric,Medium
+severity_classification,severity_04,F05,test,Dysarthric,High
+severity_classification,severity_04,M01,train,Dysarthric,Very Low
+severity_classification,severity_04,M04,train,Dysarthric,Very Low
+severity_classification,severity_04,M05,train,Dysarthric,Medium
+severity_classification,severity_04,M07,train,Dysarthric,Low
+severity_classification,severity_04,M08,train,Dysarthric,High
+severity_classification,severity_04,M09,train,Dysarthric,High
+severity_classification,severity_04,M10,train,Dysarthric,High
+severity_classification,severity_04,M11,train,Dysarthric,Medium
+severity_classification,severity_04,M12,train,Dysarthric,Very Low
+severity_classification,severity_04,M14,train,Dysarthric,High
+severity_classification,severity_04,M16,train,Dysarthric,Low
+severity_classification,severity_05,F02,train,Dysarthric,Low
+severity_classification,severity_05,F03,train,Dysarthric,Very Low
+severity_classification,severity_05,F04,train,Dysarthric,Medium
+severity_classification,severity_05,F05,train,Dysarthric,High
+severity_classification,severity_05,M01,test,Dysarthric,Very Low
+severity_classification,severity_05,M04,train,Dysarthric,Very Low
+severity_classification,severity_05,M05,train,Dysarthric,Medium
+severity_classification,severity_05,M07,train,Dysarthric,Low
+severity_classification,severity_05,M08,train,Dysarthric,High
+severity_classification,severity_05,M09,train,Dysarthric,High
+severity_classification,severity_05,M10,train,Dysarthric,High
+severity_classification,severity_05,M11,train,Dysarthric,Medium
+severity_classification,severity_05,M12,train,Dysarthric,Very Low
+severity_classification,severity_05,M14,train,Dysarthric,High
+severity_classification,severity_05,M16,train,Dysarthric,Low
+severity_classification,severity_06,F02,train,Dysarthric,Low
+severity_classification,severity_06,F03,train,Dysarthric,Very Low
+severity_classification,severity_06,F04,train,Dysarthric,Medium
+severity_classification,severity_06,F05,train,Dysarthric,High
+severity_classification,severity_06,M01,train,Dysarthric,Very Low
+severity_classification,severity_06,M04,test,Dysarthric,Very Low
+severity_classification,severity_06,M05,train,Dysarthric,Medium
+severity_classification,severity_06,M07,train,Dysarthric,Low
+severity_classification,severity_06,M08,train,Dysarthric,High
+severity_classification,severity_06,M09,train,Dysarthric,High
+severity_classification,severity_06,M10,train,Dysarthric,High
+severity_classification,severity_06,M11,train,Dysarthric,Medium
+severity_classification,severity_06,M12,train,Dysarthric,Very Low
+severity_classification,severity_06,M14,train,Dysarthric,High
+severity_classification,severity_06,M16,train,Dysarthric,Low
+severity_classification,severity_07,F02,train,Dysarthric,Low
+severity_classification,severity_07,F03,train,Dysarthric,Very Low
+severity_classification,severity_07,F04,train,Dysarthric,Medium
+severity_classification,severity_07,F05,train,Dysarthric,High
+severity_classification,severity_07,M01,train,Dysarthric,Very Low
+severity_classification,severity_07,M04,train,Dysarthric,Very Low
+severity_classification,severity_07,M05,test,Dysarthric,Medium
+severity_classification,severity_07,M07,train,Dysarthric,Low
+severity_classification,severity_07,M08,train,Dysarthric,High
+severity_classification,severity_07,M09,train,Dysarthric,High
+severity_classification,severity_07,M10,train,Dysarthric,High
+severity_classification,severity_07,M11,train,Dysarthric,Medium
+severity_classification,severity_07,M12,train,Dysarthric,Very Low
+severity_classification,severity_07,M14,train,Dysarthric,High
+severity_classification,severity_07,M16,train,Dysarthric,Low
+severity_classification,severity_08,F02,train,Dysarthric,Low
+severity_classification,severity_08,F03,train,Dysarthric,Very Low
+severity_classification,severity_08,F04,train,Dysarthric,Medium
+severity_classification,severity_08,F05,train,Dysarthric,High
+severity_classification,severity_08,M01,train,Dysarthric,Very Low
+severity_classification,severity_08,M04,train,Dysarthric,Very Low
+severity_classification,severity_08,M05,train,Dysarthric,Medium
+severity_classification,severity_08,M07,test,Dysarthric,Low
+severity_classification,severity_08,M08,train,Dysarthric,High
+severity_classification,severity_08,M09,train,Dysarthric,High
+severity_classification,severity_08,M10,train,Dysarthric,High
+severity_classification,severity_08,M11,train,Dysarthric,Medium
+severity_classification,severity_08,M12,train,Dysarthric,Very Low
+severity_classification,severity_08,M14,train,Dysarthric,High
+severity_classification,severity_08,M16,train,Dysarthric,Low
+severity_classification,severity_09,F02,train,Dysarthric,Low
+severity_classification,severity_09,F03,train,Dysarthric,Very Low
+severity_classification,severity_09,F04,train,Dysarthric,Medium
+severity_classification,severity_09,F05,train,Dysarthric,High
+severity_classification,severity_09,M01,train,Dysarthric,Very Low
+severity_classification,severity_09,M04,train,Dysarthric,Very Low
+severity_classification,severity_09,M05,train,Dysarthric,Medium
+severity_classification,severity_09,M07,train,Dysarthric,Low
+severity_classification,severity_09,M08,test,Dysarthric,High
+severity_classification,severity_09,M09,train,Dysarthric,High
+severity_classification,severity_09,M10,train,Dysarthric,High
+severity_classification,severity_09,M11,train,Dysarthric,Medium
+severity_classification,severity_09,M12,train,Dysarthric,Very Low
+severity_classification,severity_09,M14,train,Dysarthric,High
+severity_classification,severity_09,M16,train,Dysarthric,Low
+severity_classification,severity_10,F02,train,Dysarthric,Low
+severity_classification,severity_10,F03,train,Dysarthric,Very Low
+severity_classification,severity_10,F04,train,Dysarthric,Medium
+severity_classification,severity_10,F05,train,Dysarthric,High
+severity_classification,severity_10,M01,train,Dysarthric,Very Low
+severity_classification,severity_10,M04,train,Dysarthric,Very Low
+severity_classification,severity_10,M05,train,Dysarthric,Medium
+severity_classification,severity_10,M07,train,Dysarthric,Low
+severity_classification,severity_10,M08,train,Dysarthric,High
+severity_classification,severity_10,M09,test,Dysarthric,High
+severity_classification,severity_10,M10,train,Dysarthric,High
+severity_classification,severity_10,M11,train,Dysarthric,Medium
+severity_classification,severity_10,M12,train,Dysarthric,Very Low
+severity_classification,severity_10,M14,train,Dysarthric,High
+severity_classification,severity_10,M16,train,Dysarthric,Low
+severity_classification,severity_11,F02,train,Dysarthric,Low
+severity_classification,severity_11,F03,train,Dysarthric,Very Low
+severity_classification,severity_11,F04,train,Dysarthric,Medium
+severity_classification,severity_11,F05,train,Dysarthric,High
+severity_classification,severity_11,M01,train,Dysarthric,Very Low
+severity_classification,severity_11,M04,train,Dysarthric,Very Low
+severity_classification,severity_11,M05,train,Dysarthric,Medium
+severity_classification,severity_11,M07,train,Dysarthric,Low
+severity_classification,severity_11,M08,train,Dysarthric,High
+severity_classification,severity_11,M09,train,Dysarthric,High
+severity_classification,severity_11,M10,test,Dysarthric,High
+severity_classification,severity_11,M11,train,Dysarthric,Medium
+severity_classification,severity_11,M12,train,Dysarthric,Very Low
+severity_classification,severity_11,M14,train,Dysarthric,High
+severity_classification,severity_11,M16,train,Dysarthric,Low
+severity_classification,severity_12,F02,train,Dysarthric,Low
+severity_classification,severity_12,F03,train,Dysarthric,Very Low
+severity_classification,severity_12,F04,train,Dysarthric,Medium
+severity_classification,severity_12,F05,train,Dysarthric,High
+severity_classification,severity_12,M01,train,Dysarthric,Very Low
+severity_classification,severity_12,M04,train,Dysarthric,Very Low
+severity_classification,severity_12,M05,train,Dysarthric,Medium
+severity_classification,severity_12,M07,train,Dysarthric,Low
+severity_classification,severity_12,M08,train,Dysarthric,High
+severity_classification,severity_12,M09,train,Dysarthric,High
+severity_classification,severity_12,M10,train,Dysarthric,High
+severity_classification,severity_12,M11,test,Dysarthric,Medium
+severity_classification,severity_12,M12,train,Dysarthric,Very Low
+severity_classification,severity_12,M14,train,Dysarthric,High
+severity_classification,severity_12,M16,train,Dysarthric,Low
+severity_classification,severity_13,F02,train,Dysarthric,Low
+severity_classification,severity_13,F03,train,Dysarthric,Very Low
+severity_classification,severity_13,F04,train,Dysarthric,Medium
+severity_classification,severity_13,F05,train,Dysarthric,High
+severity_classification,severity_13,M01,train,Dysarthric,Very Low
+severity_classification,severity_13,M04,train,Dysarthric,Very Low
+severity_classification,severity_13,M05,train,Dysarthric,Medium
+severity_classification,severity_13,M07,train,Dysarthric,Low
+severity_classification,severity_13,M08,train,Dysarthric,High
+severity_classification,severity_13,M09,train,Dysarthric,High
+severity_classification,severity_13,M10,train,Dysarthric,High
+severity_classification,severity_13,M11,train,Dysarthric,Medium
+severity_classification,severity_13,M12,test,Dysarthric,Very Low
+severity_classification,severity_13,M14,train,Dysarthric,High
+severity_classification,severity_13,M16,train,Dysarthric,Low
+severity_classification,severity_14,F02,train,Dysarthric,Low
+severity_classification,severity_14,F03,train,Dysarthric,Very Low
+severity_classification,severity_14,F04,train,Dysarthric,Medium
+severity_classification,severity_14,F05,train,Dysarthric,High
+severity_classification,severity_14,M01,train,Dysarthric,Very Low
+severity_classification,severity_14,M04,train,Dysarthric,Very Low
+severity_classification,severity_14,M05,train,Dysarthric,Medium
+severity_classification,severity_14,M07,train,Dysarthric,Low
+severity_classification,severity_14,M08,train,Dysarthric,High
+severity_classification,severity_14,M09,train,Dysarthric,High
+severity_classification,severity_14,M10,train,Dysarthric,High
+severity_classification,severity_14,M11,train,Dysarthric,Medium
+severity_classification,severity_14,M12,train,Dysarthric,Very Low
+severity_classification,severity_14,M14,test,Dysarthric,High
+severity_classification,severity_14,M16,train,Dysarthric,Low
+severity_classification,severity_15,F02,train,Dysarthric,Low
+severity_classification,severity_15,F03,train,Dysarthric,Very Low
+severity_classification,severity_15,F04,train,Dysarthric,Medium
+severity_classification,severity_15,F05,train,Dysarthric,High
+severity_classification,severity_15,M01,train,Dysarthric,Very Low
+severity_classification,severity_15,M04,train,Dysarthric,Very Low
+severity_classification,severity_15,M05,train,Dysarthric,Medium
+severity_classification,severity_15,M07,train,Dysarthric,Low
+severity_classification,severity_15,M08,train,Dysarthric,High
+severity_classification,severity_15,M09,train,Dysarthric,High
+severity_classification,severity_15,M10,train,Dysarthric,High
+severity_classification,severity_15,M11,train,Dysarthric,Medium
+severity_classification,severity_15,M12,train,Dysarthric,Very Low
+severity_classification,severity_15,M14,train,Dysarthric,High
+severity_classification,severity_15,M16,test,Dysarthric,Low
